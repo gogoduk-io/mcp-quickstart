@@ -1,5 +1,7 @@
 # GoGoDuk Remote MCP Server — Quickstart
 
+[![GoGoDuk MCP connector](https://glama.ai/mcp/connectors/com.gogoduk.mcp/go-go-duk/badges/score.svg)](https://glama.ai/mcp/connectors/com.gogoduk.mcp/go-go-duk)
+
 Connect **Cursor**, **Claude Code**, **Claude Desktop**, **Windsurf**, or **VS Code Copilot** directly to **GoGoDuk Map APIs** via the Model Context Protocol (MCP) — no local server or binary required.
 
 - **Endpoint URL:** `https://mcp.gogoduk.com/mcp`
