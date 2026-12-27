@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gogoduk": {
+      "url": "https://mcp.gogoduk.com/mcp",
+      "headers": {
+        "Authorization": "Bearer gdk_live_YOUR_API_KEY"
+      }
+    }
+  }
+}

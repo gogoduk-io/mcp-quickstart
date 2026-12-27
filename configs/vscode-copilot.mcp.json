@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "gogoduk": {
+      "type": "http",
+      "url": "https://mcp.gogoduk.com/mcp",
+      "headers": {
+        "X-API-Key": "gdk_live_YOUR_API_KEY"
+      }
+    }
+  }
+}
